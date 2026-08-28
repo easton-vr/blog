@@ -1,10 +1,10 @@
-.app {
+.app1 {
   position: relative;
   background-image: url("./assets/estrelals2.png");
   background-repeat: repeat;
   min-height: 100vh;
 
-  animation: moverEstrellas 5s linear infinite;
+  animation: moverEstrellas 15s linear infinite;
 }
 
 @keyframes moverEstrellas {
