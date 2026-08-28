@@ -11,10 +11,10 @@ function App() {
   return (
     <Layout>
       <Routes>
-        <Route path="blog/" element={<h1 style={{ color: "white" }}>en contrucion</h1>} />
-        <Route path="blog/pruebas" element={<Calificaciones />} />
-        <Route path="blog/formAgregarProducto" element={<FormAgregarProducto />} />
-        <Route path="blog/123456" element={<Admin />} />
+        <Route path="/" element={<h1 style={{ color: "white" }}>en contrucion :v</h1>} />
+        <Route path="/pruebas" element={<Calificaciones />} />
+        <Route path="/formAgregarProducto" element={<FormAgregarProducto />} />
+        <Route path="/123456" element={<Admin />} />
       </Routes>
     </Layout>
 
